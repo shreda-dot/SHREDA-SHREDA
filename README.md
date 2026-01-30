@@ -23,20 +23,32 @@ I am a Software Engineer with **3 years of experience** building high-performanc
 ---
 
 ### 📂 Featured Work
-* **SHREDA INVESTMENT ** - *A full-stack application migrating from client-side logic to a robust Node.js backend.*
-
+* **SHREDA INVESTMENT** - *A full-stack application migrating from client-side logic to a robust Node.js backend.*
 
 ---
 
-### 📊 GitHub Impact
-<p align="left">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreda-dot&layout=compact&theme=vision-friendly-dark" alt="Top Languages" height="165" />
-<img src="https://github-readme-stats.vercel.app/api?username=shreda-dot&show_icons=true&theme=vision-friendly-dark" alt="GitHub Stats" height="165" />
-</p>
+### 🛠️ Tech Stack & Ecosystem
+
+**Expertise (Frontend)** ![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,sass)
+
+**Current Focus (Backend & Infrastructure)** ![Learning](https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,docker,aws,git,postman)
+
+---
+
+### 🎯 Current Mission
+I am currently deep-diving into the backend to understand how to build systems that are as robust as they are beautiful. My immediate goals include:
+* **Database Optimization:** Moving beyond basic CRUD to efficient indexing and schema design.
+* **API Security:** Implementing robust JWT, OAuth, and rate-limiting strategies.
+* **Architecture:** Transitioning from monolithic thinking to scalable microservices.
 
 ---
 
 ### 🤝 Let's Connect
 I'm always open to discussing system architecture, frontend performance, or collaborative open-source work.
 
-**[Twitter](https://x.com/sha_dra_ch) • [Personal Website](https://t.co/JLB6cLCLSm) • [Email](ezinwa.ugochukw@gmail.com)**
+**[Twitter](https://x.com/sha_dra_ch) • [Personal Website](https://t.co/JLB6cLCLSm) • [Email](mailto:ezinwa.ugochukw@gmail.com)**
+
+---
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=shreda-dot&label=Profile%20views&color=0e75b6&style=flat" alt="shreda-dot" />
+</p>
