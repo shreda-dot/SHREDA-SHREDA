@@ -1,5 +1,5 @@
 # 👨‍💻 SHREDA
-### **Software Engineer | Frontend Specialist ➡️ Distributed Systems Enthusiast**
+### **Software Engineer ➡️ Distributed Systems Enthusiast**
 
 I am a Software Engineer with **3 years of experience** building high-performance web applications. While my foundation is rooted in creating intuitive, pixel-perfect user interfaces, I am currently pivoting my focus toward **Backend Architecture and System Scalability.** My goal is to bridge the gap between seamless front-facing products and robust, data-driven backends.
 
