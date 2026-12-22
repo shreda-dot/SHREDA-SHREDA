@@ -23,7 +23,7 @@ I am a Software Engineer with **3 years of experience** building high-performanc
 ---
 
 ### 📂 Featured Work
-* **[SHREDA INVESTMENT](https://t.co/JLB6cLCLSm)** - *A full-stack application migrating from client-side logic to a robust Node.js backend.*
+* **[Schooldra](https://schooldra.com)** - *A full-stack application migrating from client-side logic to a robust Node.js backend.*
 
 ---
 
